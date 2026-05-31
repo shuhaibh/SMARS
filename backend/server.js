@@ -40,6 +40,6 @@ app.use("/api", contactRoutes);
 app.use("/api/fcm", fcmRoutes);
 
 app.listen(PORT, () => {
-  console.log(`Server running on http://172.16.1.124:${PORT}`);
+  console.log(`Server running on http://localhost:5000`);
 });
 
